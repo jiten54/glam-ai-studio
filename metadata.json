@@ -1,0 +1,6 @@
+{
+  "name": "Glam AI Clone",
+  "description": "Premium, interactive AI-powered portrait and video editor simulation featuring real-time beauty filters, background removal presets, timeline trimmer, and beautiful export overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
